@@ -1,0 +1,29 @@
+[
+  {
+    "card_number": "1234-5678",
+    "account_number": "ACC-123456",
+    "pin": "1111",
+    "balance": 500000,
+    "blocked": false,
+    "failed_attempts": 0,
+    "transactions": []
+  },
+  {
+    "card_number": "9876-5432",
+    "account_number": "ACC-987654",
+    "pin": "2222",
+    "balance": 1000000,
+    "blocked": false,
+    "failed_attempts": 0,
+    "transactions": []
+  },
+  {
+    "card_number": "3235-8606",
+    "account_number": "ACC-216067",
+    "pin": "1234",
+    "balance": 12030000,
+    "blocked": false,
+    "failed_attempts": 0,
+    "transactions": []
+  }
+]
